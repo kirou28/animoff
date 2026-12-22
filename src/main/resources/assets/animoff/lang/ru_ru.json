@@ -1,0 +1,11 @@
+{
+  "animoff.title": "AnimOff: отключение анимаций",
+  "animoff.items": "Вращение предметов на земле",
+  "animoff.pickup": "Анимация подбора предметов",
+  "animoff.hotbar": "Смена предмета в хотбаре",
+  "animoff.sway": "Качание руки при повороте",
+  "animoff.eating": "Анимация еды и зелий",
+  "animoff.mobs": "Анимации мобов",
+  "animoff.all_off": "Отключить все",
+  "animoff.all_on": "Вернуть все"
+}

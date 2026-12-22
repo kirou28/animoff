@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "ru.animoff.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayNetworkHandlerMixin",
+    "HeldItemRendererMixin",
+    "ItemEntityRendererMixin",
+    "LivingEntityRendererMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

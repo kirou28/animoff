@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "animoff",
+  "version": "1.0.0",
+  "name": "AnimOff",
+  "description": "Отключение анимаций. Меню открывается клавишей O.",
+  "environment": "client",
+  "mixins": ["animoff.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}

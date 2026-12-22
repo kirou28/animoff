@@ -1,0 +1,11 @@
+{
+  "animoff.title": "AnimOff: disable animations",
+  "animoff.items": "Dropped item spinning",
+  "animoff.pickup": "Item pickup animation",
+  "animoff.hotbar": "Hotbar switch animation",
+  "animoff.sway": "Hand sway when turning",
+  "animoff.eating": "Eating and drinking animation",
+  "animoff.mobs": "Mob animations",
+  "animoff.all_off": "Disable all",
+  "animoff.all_on": "Restore all"
+}
